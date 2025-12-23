@@ -1,0 +1,56 @@
+Random Trivia Question
+Problem Statement
+Your friend wants a simple webpage where they can see a random trivia question and then reveal 
+the correct answer when they are ready. They should also be able to move on to another random question after that.
+
+You will build a small trivia explorer page that shows one question at a time and lets 
+the user reveal the answer and then load the next question. There will be no scoring.
+
+API Information
+You will use The Trivia API to get random trivia questions.
+
+API documentation (version 2): https://the-trivia-api.com/docs/v2/
+Before you start coding, read the documentation carefully to find which endpoint returns random questions, 
+how to request only one question at a time, and which fields you should use for the question text, correct answer, category, and difficulty.
+
+Testing and Debugging
+To fully understand the challenge, you should follow these two steps:
+
+Use Postman to learn how the API behaves
+Send a test request to the API endpoint.
+Check the response to understand which fields you will receive.
+This helps you understand what your request and response will look like before writing any code.
+Build and test your project locally
+Write your code on your local computer using an index.html and script.js file.
+Open your HTML file in the browser to test your interface and API calls.
+Use DevTools effectively:
+Sources tab: to debug your JavaScript step by step and inspect variables.
+Network tab: to see each request your page makes, what data was sent, and what response came back.
+
+Your Task
+Create a webpage with:
+An area to display the question text.
+An area to display the category and difficulty.
+An area to display the correct answer.
+An area to display error messages.
+A "Show Answer" button.
+A "Next Question" button that is disabled by default.
+
+When the page first loads:
+Fetch one random question from The Trivia API.
+Use the data from the response to show the question text, category, and difficulty on the page.
+Do not display the answer yet.
+
+When the user clicks "Show Answer":
+Show the correct answer for the currently loaded question in the answer area.
+
+Disable the "Show Answer" button and enable the "Next Question" button so the user can move to another question.
+When the user clicks "Next Question":
+Fetch a new random question from The Trivia API.
+Update the page with the new question text, category, and difficulty.
+
+Clear the answer and any old error message.
+Disable the "Next Question" button and enable the "Show Answer" button for the new question.
+
+Any error message received during the fetching of questions, such as network failures or unexpected responses, 
+should be displayed in the error message area instead of leaving the page empty or broken.
